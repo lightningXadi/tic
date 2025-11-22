@@ -86,8 +86,10 @@ restartBtn.addEventListener('click', ()=>{
 });
 downloadCppBtn.addEventListener('click', ()=>{
   // replace with actual link to your cpp file in the repo after you upload
-  const url = 'YOUR_CPP_FILE_PATH_HERE'; // update when uploading
+  const url = './tic.cpp';
+ // update when uploading
   window.open(url, '_blank');
 });
 
 createBoard();
+
